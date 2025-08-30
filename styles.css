@@ -50,14 +50,24 @@ h1{
 }
 
 #maxContainer{
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  grid-template-columns: repeat(3, 1fr);
   justify-content: center;
   grid-gap: 10px;
   margin: 0 auto;
   height: 3rem;
-  padding-top: 1vh;
+  padding-top: 2vh;
+  padding-bottom: 1vh;
 }
+
+#submit {
+    width: 8vw;
+    height: 5.5vh;
+}
+
+/* #submit:hover {
+    background-color: blanchedalmond;
+} */
 
 #maxNumber {
     background-color: rgba(224, 151, 223, 1);
@@ -89,6 +99,10 @@ button {
     border: none;
     font-family: JetBrains Mono;
     box-shadow: 0.5px 1px 5px rgb(60, 58, 58);
+}
+
+button:hover{
+    background-color: blanchedalmond;
 }
 
 #P2 {
