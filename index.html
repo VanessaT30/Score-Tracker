@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+        <!-- <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script> -->
 </head>
 
 <body>
@@ -27,7 +28,7 @@
         <div id="maxContainer">
             <p>Up to:</p>
             <input type="number" id="maxNumber"></input>
-            <button id="Submit">Submit</button>
+            <button id="submit">Submit</button>
         </div>
 
         <div id="buttons">
@@ -36,10 +37,11 @@
         <button type="reset" class="options"id="reset">Reset</a>
         </div>
     </div>
+    
+<!-- <canvas id="confetti"></canvas> -->
+    <div id="message"> </div>
 
-    <div id="message">
-        
-    </div>
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
     <script src="app.js"></script>
 </body>
 
